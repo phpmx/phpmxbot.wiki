@@ -28,7 +28,10 @@ Please **read the full page** and **start the local app** before starting with t
 
 ![Screen Shot 2020-10-29 at 12 46 44 PM](https://user-images.githubusercontent.com/953140/97616518-09608580-19f3-11eb-8c4b-9f89d3157fba.png)
 
-5. After the app is correctly installed, copy your bot token, save it to config.ini
+5. After the app is correctly installed, copy your bot token, save it to config.ini, and restart the server.
+
+* If running on the foreground, kill `docker-compose` with Ctrl+C and start it again.
+* If running on the background, run `docker-compose restart`.
 
 6. On a **new browser tab/window**, open the [ngrok inspector](http://localhost:4040) and copy the public https URL.
 
