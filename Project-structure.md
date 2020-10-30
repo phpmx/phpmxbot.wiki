@@ -16,15 +16,15 @@ The folowing block shows some of the files and folders in this project.
 
 ### admin
 
-Self contained SQLite management UI. Based in [Adminer](https://www.adminer.org).
+Self contained [[SQLite admin]] UI. Built with [Adminer](https://www.adminer.org).
 
 ### config.example.ini
 
-Example configuration file. Use it to create your own `config.ini`
+Example configuration file. Used by `./bootstrap.sh` to create `config.ini`. Project configuration including Slack token and DB paths.
 
 ### db
 
-SQLite folder. The database is not contained in the repo, instead the file `bootstrap.php` is used to initialize your local file; `phpmxbot.sql` contains the necessary SQL statements to accomplish this task, including a special string `%%PASSWORD_HASH%%` that will be replaced with your password choice.
+SQLite folder. The database is not contained in the repo, instead it is generated automatically when running `./bootstrap.sh`. The file `bootstrap.php` is used to initialize your local file, and `phpmxbot.sql` contains the necessary SQL statements to accomplish this task, including a special string `%%PASSWORD_HASH%%` that will be replaced with your password choice.
 
 ### index.php
 
