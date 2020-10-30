@@ -1,7 +1,8 @@
 Here you will find a more detailed information about this project.
 
-* [[Slack setup]]
-* [[Running locally]]
-* [[SQLite admin]]
-* [[ngrok token]]
-* [[Project structure]]
+* [[Slack Setup]]
+* [[Running Locally]]
+* [[SQLite Admin]]
+* [[DataBase Migrations]]
+* [[ngrok Token]]
+* [[Project Structure]]
