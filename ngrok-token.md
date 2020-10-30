@@ -1,0 +1,3 @@
+If you have an [ngrok](https://ngrok.com) account, you can use it with the docker container!
+
+After running `./bootstrap.sh` add the value of your ngrok auth token to `.env` file in the project root and start the containers with `docker-compose up`. If you have the containers already running, you might need to do `docker-compose down` and then `docker-compose up` for the ngrok container to "see" the token and use it.
