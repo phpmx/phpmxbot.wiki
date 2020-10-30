@@ -3,7 +3,7 @@ To make things easier for everyone, this project is setup to use `docker-compose
 - Checks for `config.ini` and creates one if missing.
 - Checks for `.env` and creates one if missing.
 - Checks for the SQLite database and creates one if missing, prompting the user for an `admin` password.
-- Checks for `vendor` folder and runs composer install if missing.
+- Checks for `vendor` folder and runs `composer install` if missing.
 
 No local PHP is required to run this script, everything runs with docker to avoid local dependencies as much as possible.
 
