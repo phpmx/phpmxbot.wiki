@@ -7,7 +7,7 @@ To make things easier for everyone, this project is setup to use `docker-compose
 
 No local PHP is required to run this script, everything runs with docker to avoid local dependencies as much as possible.
 
-After the setup steps are completed, the project can started easily by running:
+After the setup steps are completed, the project can be started by running:
 
 ```
 docker-compose up
