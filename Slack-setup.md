@@ -34,6 +34,7 @@ Please **read the full page** and **start the local app** before starting with t
 * If running on the background, run `docker-compose restart`.
 
 6. On a **new browser tab/window**, open the [ngrok inspector](http://localhost:4040) and copy the public https URL.
+> if you don't have already install ngrok please download and install from here [Ngrok Download](https://ngrok.com/download)
 
 ![Screen Shot 2020-10-29 at 12 49 22 PM](https://user-images.githubusercontent.com/953140/97616946-8ee43580-19f3-11eb-9027-dc8717e32113.png)
 
